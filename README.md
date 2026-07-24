@@ -1,4 +1,4 @@
-# R.P.Y. Convent Public School Website
+# BBS International School Website
 
 ## 🌐 Live Demo
 
